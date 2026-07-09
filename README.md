@@ -33,6 +33,14 @@ Skills activate automatically when working on relevant files:
 
 ## Documentation
 
+> **Authoritative reference:** Perceptive Automation now publish the official Indigo
+> documentation as versioned Markdown at [docs.indigodomo.com](https://docs.indigodomo.com/),
+> including machine-readable LLM bundles — a link map at
+> [`/2025.2/llms.txt`](https://docs.indigodomo.com/2025.2/llms.txt) and the full docs at
+> [`/2025.2/llms-full.txt`](https://docs.indigodomo.com/2025.2/llms-full.txt). Treat those as
+> the source of truth for API signatures, XML/ConfigUI attributes and IOM detail; the guides
+> below are the tutorial, workflow and example layer on top. (The old wiki is being retired.)
+
 - `docs/plugin-dev/` — Plugin development guides, concepts, API reference
 - `docs/api/` — WebSocket and HTTP API integration docs
 - `docs/control-pages/` — Control page schema, images, layouts, export
@@ -45,7 +53,8 @@ Skills activate automatically when working on relevant files:
 ## Related
 
 - [Indigo](https://www.indigodomo.com) — Home automation platform for macOS
-- [Plugin Developer's Guide](https://wiki.indigodomo.com/doku.php?id=indigo_2025.1_documentation:plugin_guide)
+- [Official documentation](https://docs.indigodomo.com/) — versioned Markdown docs + LLM bundles
+- [Plugin Developer's Guide](https://docs.indigodomo.com/2025.2/plugin-dev/guide/)
 - [Developer Forum](https://forums.indigodomo.com/viewforum.php?f=18)
 
 ## License
