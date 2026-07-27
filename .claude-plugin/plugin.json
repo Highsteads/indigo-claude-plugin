@@ -1,6 +1,6 @@
 {
   "name": "indigo",
   "version": "1.9.6",
-  "description": "Indigo home automation development toolkit \u2014 plugin development, API integration, and control page building",
+  "description": "Indigo home automation development toolkit \u2014 plugin development, API integration, control page and HTML dashboard building, bulk plugin updates, and SQL Logger debugging",
   "repository": "https://github.com/simons-plugins/indigo-claude-plugin"
 }
